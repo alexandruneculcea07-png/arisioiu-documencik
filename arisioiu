@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arisioiu Documencik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; }
+        .warning { background: linear-gradient(90deg, #f59e0b, #dc2626); }
+        .gallery img {
+            transition: all 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.5);
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+    <!-- HEADER -->
+    <header class="border-b border-zinc-800 bg-black py-4">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            <div>
+                <h1 class="text-3xl font-bold">Arisioiu Documencik</h1>
+                <p class="text-amber-400 text-sm">Ariesei • Только для шуток и съёмок</p>
+            </div>
+            <div class="flex gap-4">
+                <a href="https://wa.me/37378224941" target="_blank" 
+                   class="flex items-center gap-2 bg-green-500 hover:bg-green-600 px-5 py-2.5 rounded-xl font-medium transition">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    <span>+373 78 224 941</span>
+                </a>
+                <a href="https://wa.me/33753107080" target="_blank" 
+                   class="flex items-center gap-2 bg-green-500 hover:bg-green-600 px-5 py-2.5 rounded-xl font-medium transition">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    <span>+33 7 53 10 70 80</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-4xl mx-auto px-6 py-12">
+
+        <!-- WARNING -->
+        <div class="warning text-center py-4 rounded-2xl mb-10 text-white font-semibold text-lg">
+            ⚠️ ВНИМАНИЕ: Это не настоящие документы! Только для развлечений и съёмок.
+        </div>
+
+        <!-- MAIN TEXT -->
+        <div class="prose prose-invert max-w-none text-lg">
+            <p class="text-xl leading-relaxed">
+                Привет!<br><br>
+                Изготавливаю документы в формате PDF и на пластике (самого высокого качества).<br>
+                Оплата только после того, как увидишь готовый результат.
+            </p>
+
+            <h2 class="text-2xl font-semibold mt-10 mb-6">Предлагаю следующие документы:</h2>
+            
+            <ul class="space-y-3 text-lg">
+                <li>✅ Водительские права: FR / MD / RO / PL / BG / RUS…</li>
+                <li>✅ Удостоверение личности / ID-карта: FR / RO / PL / BG / IT…</li>
+                <li>✅ Вид на жительство (Titre de séjour)</li>
+                <li>✅ Счёт EDF (Factură EDF)</li>
+                <li>✅ Расчётный лист / Зарплатная ведомость</li>
+                <li>✅ Румынские сертификаты</li>
+                <li>✅ Загранпаспорт: MD / RO</li>
+                <li>✅ Временное автострахование (Attestation d’assurance auto provisoire)</li>
+            </ul>
+
+            <!-- Галерея примеров -->
+            <div class="my-12">
+                <h3 class="text-xl font-semibold mb-6 text-center text-amber-400">Примеры нашей работы:</h3>
+                <div class="gallery grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <img src="IMG_2435.jpeg" alt="Румынские водительские права" 
+                         class="w-full rounded-3xl shadow-2xl border border-zinc-700">
+                    <img src="IMG_2195.jpeg" alt="ID-карта Румынии" 
+                         class="w-full rounded-3xl shadow-2xl border border-zinc-700">
+                    <img src="IMG_0036.jpeg" alt="Чешское удостоверение личности" 
+                         class="w-full rounded-3xl shadow-2xl border border-zinc-700">
+                    <img src="cb2d13a7-4c07-4a44-be3c-337f87192cee.jpeg" alt="Болгарский загранпаспорт" 
+                         class="w-full rounded-3xl shadow-2xl border border-zinc-700">
+                </div>
+            </div>
+
+            <p class="mt-10 text-xl">
+                И многое другое — напиши мне, если нужен другой тип документа.<br><br>
+                <strong>Цены разумные, работа быстрая и суперкачественная.</strong>
+            </p>
+
+            <div class="bg-zinc-900 border border-zinc-700 rounded-3xl p-8 mt-12 text-center">
+                <p class="text-2xl font-semibold mb-6">Жду твоего сообщения в личку!</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/37378224941" target="_blank"
+                       class="flex-1 bg-green-500 hover:bg-green-600 text-black font-bold py-4 rounded-2xl flex items-center justify-center gap-3 text-lg">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                        Написать +373 78 224 941
+                    </a>
+                    <a href="https://wa.me/33753107080" target="_blank"
+                       class="flex-1 bg-green-500 hover:bg-green-600 text-black font-bold py-4 rounded-2xl flex items-center justify-center gap-3 text-lg">
+                        <i class="fab fa-whatsapp text-2xl"></i>
+                        Написать +33 7 53 10 70 80
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-zinc-800 py-8 text-center text-zinc-500 text-sm">
+        <p>Все документы изготавливаются исключительно в шуточной и сувенирной форме.<br>
+        Мы не несём ответственности за неправомерное использование.</p>
+    </footer>
+
+</body>
+</html>
